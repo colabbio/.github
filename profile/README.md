@@ -4,7 +4,9 @@
 
 [![ColabBio.org — Advancing Precision Medicine through Open Source](https://raw.githubusercontent.com/colabbio/.github/main/docs/colabbio_org_preview.png)](https://colabbio.org)
 
-**ColabBio** (`https://colabbio.org`) is an open, modular platform for federated biomedical AI, computational pathology, and clinical informatics. It bridges regulated hospital data systems (**OMOP CDM**, **HL7 FHIR R4**, **Orthanc DICOMweb**, **OMERO**) with standard bioinformatics and deep learning workflows (**Nextflow**, **PyTorch**, **OpenSlide**) without centralizing raw Protected Health Information (PHI).
+**ColabBio** (`https://colabbio.org`) is an **Open Science** infrastructure for **federated training**, **multi-center federated studies**, and **multi-center application distribution** across computational pathology, bioinformatics, and clinical informatics.
+
+Built around **data privacy by design** (zero PHI egress under **GDPR** and **HIPAA**), ColabBio lets research consortia and hospitals distribute containerized AI applications and **Nextflow** pipelines across heterogeneous clinical and HPC nodes—binding **OMOP CDM**, **HL7 FHIR R4**, **Orthanc DICOMweb**, and **OMERO** locally while keeping all raw patient data inside sovereign perimeters and exchanging only de-identified model weights, metrics, and SHA-256 audit manifests.
 
 ```mermaid
 flowchart LR
