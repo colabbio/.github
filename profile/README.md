@@ -2,6 +2,8 @@
 
 > *"The data doesn't move; the model goes to the data."*
 
+[![ColabBio.org — Advancing Precision Medicine through Open Source](https://raw.githubusercontent.com/colabbio/.github/main/docs/colabbio_org_preview.png)](https://colabbio.org)
+
 **ColabBio** (`https://colabbio.org`) is an open, modular platform for federated biomedical AI, computational pathology, and clinical informatics. It bridges regulated hospital data systems (**OMOP CDM**, **HL7 FHIR R4**, **Orthanc DICOMweb**, **OMERO**) with standard bioinformatics and deep learning workflows (**Nextflow**, **PyTorch**, **OpenSlide**) without centralizing raw Protected Health Information (PHI).
 
 ```mermaid
