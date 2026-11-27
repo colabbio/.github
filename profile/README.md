@@ -34,3 +34,11 @@ ColabBio follows an **Open-Core** model. We are actively working on separating o
 | **MedVFS (`cb-vfs`), `SlideLab`, `WSI_MIL`, `cb-slidelab-abmil`** | **Public (Apache 2.0)** | Core data-plane, WSI preprocessing, MIL/PAC models, and reference pipeline. |
 | **Generic Nextflow Modules, Public Docs & Researcher CLI / `A2UI` Schemas** | **Work in Progress (Private)** | Undergoing decoupling, sanitization, and security review prior to Apache 2.0 release. |
 | **ColabBio Institutional Platform** | **Institutional (Private)** | Multi-tenant hospital control-plane, IAM/RBAC governance, clinical workstation UX, and site-specific deployment wrappers. |
+
+---
+
+## Vision, Federated Architecture & Whitepapers
+
+- **[Modular "Lego" Architecture Manifesto](https://github.com/colabbio/.github/blob/main/docs/modular_platform_architecture.md)** — Composable AI infrastructure for digital pathology, spatial biology, and Real-World Evidence.
+- **[Transatlantic Federated MLOps (GDPR & HIPAA)](https://github.com/colabbio/.github/blob/main/docs/transatlantic_federated_mlops_gdpr_hipaa.md)** — Zero-egress multi-center training across US and European hospital networks.
+- **[Universal Platform: Neuroscience & Brain Organoids Extension](https://github.com/colabbio/.github/blob/main/docs/universal_neuroscience_extension.md)** — Extending federated zero-egress pipelines to neuro-AI and 2D+t organoid imaging.
